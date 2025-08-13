@@ -2,9 +2,9 @@ package org.globex.retail;
 
 import java.io.IOException;
 import java.io.InputStream;
-import javax.annotation.PostConstruct;
-import javax.enterprise.context.ApplicationScoped;
 
+import jakarta.annotation.PostConstruct;
+import jakarta.enterprise.context.ApplicationScoped;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 import org.everit.json.schema.Schema;
 import org.everit.json.schema.loader.SchemaLoader;

@@ -1,7 +1,7 @@
 package org.globex.retail;
 
 import io.quarkus.test.junit.QuarkusTest;
-import io.quarkus.test.junit.mockito.InjectMock;
+import io.quarkus.test.InjectMock;
 import io.restassured.RestAssured;
 import io.restassured.http.Header;
 import org.hamcrest.Matchers;
